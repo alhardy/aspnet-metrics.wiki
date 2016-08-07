@@ -33,3 +33,11 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerF
 	...
 }
 ```
+
+## Default Endpoints
+
+- /ping: Used to determine if you can get a successful pong response
+- /json: Renders all registered metrics in json format
+- /metrics-visual: Renders a UI showing metrics in realtime
+- /metrics-text: Renders registered metrics in a human readable format 
+- /health: Executes all health checks registered to determine the health of the application
