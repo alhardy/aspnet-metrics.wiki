@@ -2,7 +2,7 @@
 
 Metrics reports can be configured using the MetricsOptions class in your `startup.cs`
 
-Example using the [InfluxDB Reporter](https://github.com/mnadel/metrics.net.influxdb), you can than plug this in as a datasource in [Grafana](http://grafana.org/)
+Example using the [InfluxDB Reporter](https://github.com/mnadel/metrics.net.influxdb), you can than plug this in as a datasource in [Grafana](http://grafana.org/) to plot all your metrics as shown below the code sample.
 
 ```
 public void ConfigureServices(IServiceCollection services)
@@ -29,4 +29,6 @@ public void ConfigureServices(IServiceCollection services)
                 });
         }
 ```
+
+![Grafana](https://i.imgur.com/Ih6JUxo.png)
 
