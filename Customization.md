@@ -12,13 +12,13 @@ This library registers default settings which can be customize. These settings i
 	{
 		...
 		service
-                       .AddMetrics(options =>
-                       {
-                            options.MetricsVisualisationEnabled = false;
-                            options.MetricsEndpoint = new PathString("/metrics");                    
-                       })
-		       .AddAllPerformanceCounters()
-           	       .AddHealthChecks()
+                  .AddMetrics(options =>
+                  {
+                     options.MetricsVisualisationEnabled = false;
+                     options.MetricsEndpoint = new PathString("/metrics");                    
+                   })
+		   .AddAllPerformanceCounters()
+           	   .AddHealthChecks()
 		...
 	}
 ```
