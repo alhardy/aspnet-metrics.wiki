@@ -41,3 +41,9 @@ public void Configure(IApplicationBuilder app, IHostingEnvironment env, ILoggerF
 - /metrics-visual: Renders a UI showing metrics in realtime
 - /metrics-text: Renders registered metrics in a human readable format 
 - /health: Executes all health checks registered to determine the health of the application
+
+## Samples
+
+- [MVC Website](https://github.com/alhardy/aspnet-metrics/tree/master/src/Mvc.Sample)
+- [Web API](https://github.com/alhardy/aspnet-metrics/tree/master/src/Api.Sample)
+- [Health Checks](https://github.com/alhardy/aspnet-metrics/tree/master/src/HealthCheck.Samples)
