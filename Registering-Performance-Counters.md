@@ -1,4 +1,4 @@
-[Metrics.NET](https://github.com/Recognos/Metrics.NET) supports registering various Windows System and Application Performance counters. These can be registered using aspnet-metrics `Microsoft.Extensions.DependencyInjection.IServiceCollection` extension methods.
+[Metrics.NET](https://github.com/Recognos/Metrics.NET) supports registering various Windows System and Application Performance counters. These can be registered using [AspNet.Metrics.PerformanceCounters](https://www.nuget.org/packages/AspNet.Metrics.PerformanceCounters/) `Microsoft.Extensions.DependencyInjection.IServiceCollection` extension methods.
 
 *Example*
 
